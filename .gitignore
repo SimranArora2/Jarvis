@@ -1,0 +1,21 @@
+# Virtual Environments
+venv/
+.venv/
+.jarvis_venv/
+.venv-2/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Temp Files
+temp.wav
+
+# Memory
+memory.json
+
+# VSCode
+.vscode/
